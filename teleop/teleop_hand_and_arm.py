@@ -75,6 +75,7 @@ def on_press(key):
         START = not START
         logger_mp.info(f"[on_press] START -> {START}")
     elif key == 'q':
+        START = False
         STOP = True
     elif key == 's' and START == True:
         RECORD_TOGGLE = True
